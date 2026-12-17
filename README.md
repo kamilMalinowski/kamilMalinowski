@@ -5,7 +5,7 @@
 
 Bridging the gap between design and front-end development.
 
-📍 Gdańsk, Poland | Open to work
+Gdańsk, Poland | Open to work
 
 ## About me
 
@@ -15,27 +15,30 @@ Web & UI Designer with 5+ years of experience in front-end teams. I design acces
 
 **Design**
 
-![Figma](https://img.shields.io/badge/Figma-222222?style=flat-square&logo=figma)
-![Photoshop](https://img.shields.io/badge/Photoshop-222222?style=flat-square&logo=adobephotoshop)
-![Illustrator](https://img.shields.io/badge/Illustrator-222222?style=flat-square&logo=adobeillustrator)
+![Figma](https://img.shields.io/badge/Figma-005F80?style=flat-square)
+![Photoshop](https://img.shields.io/badge/Photoshop-005F80?style=flat-square)
+![Illustrator](https://img.shields.io/badge/Illustrator-005F80?style=flat-square)
 
 UI Design · Design Systems · Prototyping · UX Principles
 
 **Front-end**
 
-![HTML](https://img.shields.io/badge/HTML-222222?style=flat-square&logo=html5)
-![CSS](https://img.shields.io/badge/CSS-222222?style=flat-square&logo=css)
-![Sass](https://img.shields.io/badge/Sass-222222?style=flat-square&logo=sass)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-222222?style=flat-square&logo=tailwindcss)
-![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript)
+![HTML](https://img.shields.io/badge/HTML-005F80?style=flat-square)
+![CSS](https://img.shields.io/badge/CSS-005F80?style=flat-square)
+![Sass](https://img.shields.io/badge/Sass-005F80?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-005F80?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-005F80?style=flat-square)
 
 **Additional knowledge**
 
-React · Vite · Git · Bootstrap
+![React](https://img.shields.io/badge/React-005F80?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-005F80?style=flat-square)
+![Git](https://img.shields.io/badge/Git-005F80?style=flat-square)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-005F80?style=flat-square)
 
 **Accessibility**
 
-WCAG 2.1 · Accessible UI · Inclusive Design
+![WCAG](https://img.shields.io/badge/WCAG_2.1-005F80?style=flat-square)
 
 ## What I do
 
@@ -48,7 +51,6 @@ WCAG 2.1 · Accessible UI · Inclusive Design
 
 ## Let's connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge)](https://kamil--mlu.pl/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/kamil-malinowski-4034601b5/)
-[![Email](https://img.shields.io/badge/Email-222222?style=for-the-badge)](mailto:kamil.mlu.official@gmail.com)
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-087FA4?style=for-the-badge)](https://kamil--mlu.pl/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-087FA4?style=for-the-badge)](https://www.linkedin.com/in/kamil-malinowski-4034601b5/)
+[![Email](https://img.shields.io/badge/Email-087FA4?style=for-the-badge)](mailto:kamil.mlu.official@gmail.com)
